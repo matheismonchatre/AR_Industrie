@@ -11,6 +11,10 @@ public class InfoDataOnButton : MonoBehaviour
 
     // le texte en lui-même (différent du composant du texte)
     public string textInfo;
+
+    // le cadre où afficher l'icône (l'objet Image du prefab)
+    public Image iconImage;
+
     public UnityEvent<string> OnButtonClicked = new UnityEvent<string>();
 
     // va chercher le bouton pour lancer l'évènement onClick
@@ -32,5 +36,11 @@ public class InfoDataOnButton : MonoBehaviour
     private void OnClick()
     {
         OnButtonClicked.Invoke(textInfo);
+    }
+
+    // reçoit l'icône de la fiche et l'affiche dans le cadre
+    public void SetIcon(Sprite icon)
+    {
+        iconImage.sprite = icon;
     }
 }
