@@ -1,17 +1,5 @@
 {
   "dependencies": {
-    "com.bytedance.pico.xr": {
-      "version": "file:C:/Users/student/Downloads/PICO-Unity-SDK-6.3.2-20261202/PICO-Unity-SDK-6.3.2-20261202/XR",
-      "depth": 0,
-      "source": "local",
-      "dependencies": {
-        "com.unity.xr.management": "4.0.0",
-        "com.unity.xr.interaction.toolkit": "2.0.0",
-        "com.unity.xr.core-utils": "2.3.0",
-        "com.unity.ugui": "1.0.0",
-        "com.unity.textmeshpro": "3.0.6"
-      }
-    },
     "com.unity.burst": {
       "version": "1.8.31",
       "depth": 2,
@@ -224,14 +212,6 @@
       },
       "url": "https://packages.unity.com"
     },
-    "com.unity.textmeshpro": {
-      "version": "5.0.0",
-      "depth": 1,
-      "source": "builtin",
-      "dependencies": {
-        "com.unity.ugui": "2.0.0"
-      }
-    },
     "com.unity.ugui": {
       "version": "2.0.0",
       "depth": 1,
@@ -368,6 +348,15 @@
         "com.unity.xr.legacyinputhelpers": "2.1.2"
       },
       "url": "https://packages.unity.com"
+    },
+    "com.unity.xr.openxr.picoxr": {
+      "version": "file:C:/Users/student/Downloads/PICO-Unity-OpenXR-SDK-main/PICO-Unity-OpenXR-SDK-main",
+      "depth": 0,
+      "source": "local",
+      "dependencies": {
+        "com.unity.xr.core-utils": "2.2.0",
+        "com.unity.xr.openxr": "1.8.2"
+      }
     },
     "com.unity.modules.accessibility": {
       "version": "1.0.0",
