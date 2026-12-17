@@ -2,45 +2,66 @@ using UnityEngine;
 
 public class DetectionZone : MonoBehaviour
 {
-    public Renderer domeKuka;
-    [SerializeField] Camera _mainCamera;
+    [SerializeField] private Renderer domeKuka;
 
-    private Color originalCamColor;
+    [SerializeField]
+    private Color safeColor =
+        new Color(0f, 1f, 0f, 0.2f);
 
-    private Color originalDomeColor;
-    public Color dangerColor = Color.red;
+    [SerializeField]
+    private Color warningColor =
+        new Color(1f, 0.65f, 0f, 0.3f);
+
+    [SerializeField]
+    private Color dangerColor =
+        new Color(1f, 0f, 0f, 0.4f);
+
+    [SerializeField] private float transitionSpeed = 2f;
 
     private int objectsInside = 0;
+    private float transition = 0f;
 
     private void Start()
     {
-        domeKuka.material.color = originalDomeColor;
-        originalCamColor = _mainCamera.backgroundColor;
+        domeKuka.material.color = safeColor;
+    }
+
+    private void Update()
+    {
+        float target = objectsInside > 0 ? 1f : 0f;
+
+        transition = Mathf.MoveTowards(
+            transition,
+            target,
+            transitionSpeed * Time.deltaTime
+        );
+
+        if (transition <= 0.5f)
+        {
+            domeKuka.material.color = Color.Lerp(
+                safeColor, warningColor, transition * 2f
+            );
+        }
+        else
+        {
+            domeKuka.material.color = Color.Lerp(
+                warningColor, dangerColor,
+                (transition - 0.5f) * 2f
+            );
+        }
     }
 
     private void OnTriggerEnter(Collider other)
     {
+        if (!other.CompareTag("Player")) return;
+
         objectsInside++;
-        UpdateDomeColor();
-        UpdateCamColor();
     }
 
     private void OnTriggerExit(Collider other)
     {
+        if (!other.CompareTag("Player")) return;
+
         objectsInside = Mathf.Max(0, objectsInside - 1);
-        UpdateDomeColor();
-        UpdateCamColor();
-    }
-
-    private void UpdateDomeColor()
-    {
-        domeKuka.material.color =
-            objectsInside > 0 ? dangerColor : originalDomeColor;
-    }
-
-    private void UpdateCamColor()
-    {
-        _mainCamera.backgroundColor =
-            objectsInside > 0 ? dangerColor : originalCamColor;
     }
 }
