@@ -45,6 +45,7 @@ public class MenuManager : MonoBehaviour
             // associe le texte descriptif au bouton
             InfoDataOnButton idob =  go.GetComponent<InfoDataOnButton>();
             idob.textInfo = data.info;
+            idob.SetIcon(data.icon);
             // appelle la méthode
             idob.OnButtonClicked.AddListener(DisplayInfoData);
         }
