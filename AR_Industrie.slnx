@@ -1,25 +1,16 @@
 ﻿<Solution>
-  <Project Path="ByteDance.PICO.XR.csproj" />
-  <Project Path="ByteDance.PICO.SptatialUI.csproj" />
   <Project Path="Unity.XR.Interaction.Toolkit.Samples.StarterAssets.csproj" />
   <Project Path="Unity.XR.Interaction.Toolkit.Samples.StarterAssets.Editor.csproj" />
-  <Project Path="ByteDance.PICO.IconConfigurator.Editor.csproj" />
-  <Project Path="ByteDance.PICO.XR.Editor.csproj" />
-  <Project Path="ByteDance.PICO.Platform.csproj" />
+  <Project Path="PICO.TobSupport.csproj" />
+  <Project Path="Unity.XR.OpenXR.Features.PICOSupport.csproj" />
   <Project Path="MRTemplate.csproj" />
-  <Project Path="ByteDance.PICO.Enterprise.csproj" />
+  <Project Path="PICO.Platform.csproj" />
   <Project Path="Unity.XR.Interaction.Toolkit.Samples.ARStarterAssets.csproj" />
-  <Project Path="ByteDance.PICO.Platform.Editor.csproj" />
   <Project Path="Unity.XR.Interaction.Toolkit.Samples.Hands.csproj" />
+  <Project Path="PICO.Platform.Editor.csproj" />
   <Project Path="Unity.XR.Interaction.Toolkit.Samples.ARStarterAssets.Editor.csproj" />
   <Project Path="Unity.XR.Hands.Samples.VisualizerSample.csproj" />
-  <Project Path="ByteDance.PICO.Debugger.csproj" />
-  <Project Path="ByteDance.PICO.XR.Spatializer.csproj" />
-  <Project Path="ByteDance.PICO.XR.Spatializer.Example.csproj" />
-  <Project Path="ByteDance.PICO.XR.Spatializer.Editor.csproj" />
-  <Project Path="ByteDance.PICO.Interaction.csproj" />
-  <Project Path="ByteDance.PICO.CameraPack.csproj" />
-  <Project Path="ByteDance.PICO.CameraPack.Editor.csproj" />
-  <Project Path="ByteDance.PICO.Spatial.Stage.csproj" />
+  <Project Path="Unity.XR.OpenXR.Features.PICOSupport.Editor.csproj" />
+  <Project Path="Unity.XR.OpenXRPico.csproj" />
   <Project Path="Unity.XR.Interaction.Toolkit.Samples.Hands.Editor.csproj" />
 </Solution>
