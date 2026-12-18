@@ -3041,6 +3041,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: EPI_Menu
       objectReference: {fileID: 0}
+    - target: {fileID: 7680321571089353391, guid: e5d6949b8957c7e4f9987d801d77f3ea, type: 3}
+      propertyPath: m_Spacing.x
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7680321571089353391, guid: e5d6949b8957c7e4f9987d801d77f3ea, type: 3}
+      propertyPath: m_Spacing.y
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7680321571089353391, guid: e5d6949b8957c7e4f9987d801d77f3ea, type: 3}
+      propertyPath: m_CellSize.x
+      value: 22
+      objectReference: {fileID: 0}
+    - target: {fileID: 7680321571089353391, guid: e5d6949b8957c7e4f9987d801d77f3ea, type: 3}
+      propertyPath: m_CellSize.y
+      value: 22
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
