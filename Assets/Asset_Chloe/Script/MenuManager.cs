@@ -48,7 +48,13 @@ public class MenuManager : MonoBehaviour
             idob.SetIcon(data.icon);
             // appelle la méthode
             idob.OnButtonClicked.AddListener(DisplayInfoData);
+
         }
+    }
+
+    private void OnEnable()
+    {
+        _info.gameObject.SetActive(false);//cacher les infos au démarrage
     }
 
     // affiche le texte renseigné dans l'inspector
