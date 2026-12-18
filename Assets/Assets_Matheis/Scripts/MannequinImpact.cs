@@ -1,10 +1,5 @@
 using UnityEngine;
 
-// À placer sur la racine du mannequin (qui a déjà son Ragdoll). Aucun réglage.
-//
-// Debout : les os sont de vrais Rigidbody, mais verrouillés (position et rotation) : le mannequin ne bouge pas du tout.
-// Dès qu'un autre Rigidbody le touche (le bras), le verrou saute et la gravité s'active sur tout le corps.
-// La vitesse, la masse, la direction et la force du choc sont calculées par le moteur physique.
 public class MannequinImpact : MonoBehaviour
 {
     private Rigidbody[] bodies;
